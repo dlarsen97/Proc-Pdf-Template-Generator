@@ -1,0 +1,62 @@
+.app {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  background: var(--light);
+}
+
+.app-header {
+  background: white;
+  padding: 16px 20px;
+  border-bottom: 1px solid var(--border);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+.app-header h1 {
+  font-size: 24px;
+  font-weight: 600;
+  color: #333;
+  margin: 0 0 4px 0;
+}
+
+.app-header p {
+  font-size: 13px;
+  color: #666;
+  margin: 0;
+}
+
+.app-body {
+  display: flex;
+  flex: 1;
+  overflow: hidden;
+}
+
+.designer-section {
+  flex: 1;
+  overflow: hidden;
+}
+
+.preview-section {
+  width: 400px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+@media (max-width: 1024px) {
+  .preview-section {
+    width: 300px;
+  }
+}
+
+@media (max-width: 768px) {
+  .app-body {
+    flex-direction: column;
+  }
+
+  .preview-section {
+    width: 100%;
+    height: 300px;
+    border-top: 1px solid var(--border);
+  }
+}
